@@ -1,0 +1,6 @@
+transaction_type,total_transactions,fraud_transactions,fraud_percentage
+CASH_IN,109319,0,0.0
+CASH_OUT,182316,121,0.0664
+DEBIT,3603,0,0.0
+PAYMENT,164032,0,0.0
+TRANSFER,40730,112,0.275

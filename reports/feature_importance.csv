@@ -1,0 +1,14 @@
+Feature,Importance
+error_balance_sender,0.39096349717260515
+sender_balance_after,0.15827167775382567
+transaction_type_PAYMENT,0.09711120020716589
+sender_balance_before,0.08085810954504112
+transaction_amount,0.048883292023168164
+time_step,0.04438886943317896
+transaction_type_TRANSFER,0.04286701740282835
+receiver_balance_before,0.038440223305964395
+transaction_type_CASH_OUT,0.026407959766870173
+error_balance_receiver,0.025992419236401568
+receiver_balance_after,0.02552172320538142
+transaction_type_CASH_IN,0.01946001197801281
+transaction_type_DEBIT,0.0008339989695562174

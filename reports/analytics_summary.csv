@@ -1,0 +1,5 @@
+Metric,Value
+Total Transactions,500000.0
+Fraudulent Transactions,233.0
+Legitimate Transactions,499767.0
+Fraud Percentage,0.0466

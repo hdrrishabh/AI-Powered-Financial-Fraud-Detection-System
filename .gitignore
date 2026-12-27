@@ -1,0 +1,31 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+
+# Sensitive credentials
+.env
+.streamlit/secrets.toml
+
+# Large datasets
+data/raw/
+data/processed/
+*.csv
+
+# Temporary files
+*.log
+.DS_Store
+
+# Model backups
+*.bak
+!reports/analytics_summary.csv
+!reports/transaction_type_analysis.csv
+!reports/
+!reports/*.csv
+models/random_forest_500k.pkl

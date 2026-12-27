@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1_Score
+Random Forest (500K Dataset),0.99994,1.0,0.8723404255319149,0.9318181818181818
